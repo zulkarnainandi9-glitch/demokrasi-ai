@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b5d">
+<title>DEMOKRASI AI | Asisten Belajar PPKn</title>
+<style>
+:root{--navy:#123b5d;--blue:#176b87;--teal:#18a6a6;--gold:#f2b84b;--bg:#f3f7fa;--ink:#183044;--muted:#617487;--white:#fff;--line:#dce6ed;--soft:#e9f4f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.55}
+header{background:linear-gradient(120deg,#102f4b,#176b87);color:#fff;padding:30px 18px 22px}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}.brand{display:flex;align-items:center;gap:13px}.logo{width:52px;height:52px;border-radius:16px;background:#ffffff20;display:grid;place-items:center;font-size:27px;border:1px solid #ffffff55}
+h1{font-size:clamp(26px,4vw,39px);margin:0;letter-spacing:.4px}.sub{margin:7px 0 0;color:#dcecf4}.tag{display:inline-block;margin-top:14px;background:#ffffff20;border:1px solid #ffffff55;padding:5px 10px;border-radius:99px;font-size:12px}
+nav{background:#fff;box-shadow:0 3px 15px #123b5d12;position:sticky;top:0;z-index:4}.navin{display:flex;gap:6px;overflow:auto;padding-top:9px;padding-bottom:9px}.navbtn{border:0;background:transparent;padding:10px 14px;border-radius:9px;color:var(--navy);font-weight:700;cursor:pointer;white-space:nowrap}.navbtn.active,.navbtn:hover{background:var(--soft);color:var(--blue)}
+main{padding:24px 0 50px}.page{display:none}.page.active{display:block}.hero{background:linear-gradient(120deg,#e5f3f6,#fff);border:1px solid var(--line);border-radius:18px;padding:25px;display:grid;grid-template-columns:1.5fr 1fr;gap:18px;align-items:center}.hero h2{font-size:clamp(23px,3vw,32px);line-height:1.2;color:var(--navy);margin:0 0 10px}.hero p{color:var(--muted);margin:0 0 15px}.heroart{font-size:90px;text-align:center}.btn{border:0;border-radius:10px;padding:11px 16px;background:var(--blue);color:#fff;font-weight:700;cursor:pointer}.btn:hover{filter:brightness(1.08)}.btn.alt{background:var(--gold);color:#243746}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 5px 18px #123b5d08}.card .ico{font-size:27px}.card h3{margin:7px 0;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}.section-title{color:var(--navy);margin:25px 0 12px;font-size:23px}.notice{background:#fff8e8;border-left:4px solid var(--gold);padding:12px 15px;border-radius:8px;color:#68501e;font-size:14px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}.panel h2,.panel h3{color:var(--navy);margin-top:0}.muted{color:var(--muted)}.chatbox{height:350px;overflow:auto;background:#f6fafc;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}.msg{max-width:88%;padding:10px 13px;border-radius:13px;margin:8px 0;font-size:14px;white-space:pre-wrap}.bot{background:#e5f2f6;color:#17394c;border-top-left-radius:3px}.user{background:#176b87;color:white;margin-left:auto;border-top-right-radius:3px}.chatrow{display:flex;gap:8px}.chatrow input{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:15px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.chip{border:1px solid #b9d3df;background:#f5fbfd;color:#176b87;border-radius:99px;padding:7px 10px;cursor:pointer;font-size:13px}
+.lesson{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#fff;overflow:hidden}.lesson summary{padding:14px 16px;cursor:pointer;font-weight:700;color:var(--navy);background:#f8fbfd}.lesson .body{padding:15px 18px}.lesson li{margin:5px 0}.quizq{padding:14px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border:0}.quizq p{font-weight:700;margin:0 0 8px}.option{display:block;padding:7px 9px;margin:5px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}.option:hover{background:#f3f9fb}.result{display:none;background:#e8f6f1;border:1px solid #b7dfd0;padding:15px;border-radius:12px;margin-top:15px}.meta{display:grid;grid-template-columns:160px 1fr;gap:6px 12px;font-size:14px}.meta b{color:var(--navy)}footer{background:#102f4b;color:#d9e8ef;padding:22px 0;font-size:13px}footer strong{color:#fff}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.heroart{font-size:60px}.cards{grid-template-columns:1fr}.meta{grid-template-columns:1fr;gap:2px}.meta b{margin-top:7px}.navbtn{padding:9px 11px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="brand"><div class="logo">🏛️</div><div><h1>DEMOKRASI AI</h1><div class="sub">Asisten Belajar Pendidikan Pancasila dan Kewarganegaraan</div></div></div>
+ <span class="tag">MEDIA PEMBELAJARAN DIGITAL INTERAKTIF • PKN KELAS XI</span>
+ <div style="margin-top:15px;padding:12px 15px;border:1px solid #ffffff55;border-radius:12px;background:#ffffff14;max-width:620px">
+   <div style="font-weight:700;font-size:16px">ANDI ZULKARNAIN, SH.S.Pd.</div>
+   <div style="font-size:13px;color:#dcecf4;margin-top:3px">NIP. 197910142022211010</div>
+ </div>
+</div></header>
+<nav><div class="wrap navin">
+ <button class="navbtn active" data-page="home">⌂ Beranda</button>
+ <button class="navbtn" data-page="chat">💬 Tanya AI</button>
+ <button class="navbtn" data-page="materi">📚 Materi</button>
+ <button class="navbtn" data-page="quiz">📝 Kuis</button>
+ <button class="navbtn" data-page="about">ℹ Tentang</button>
+</div></nav>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero"><div><h2>Belajar Demokrasi Pancasila dengan cara lebih interaktif!</h2><p>Pelajari nilai demokrasi, musyawarah, hak dan kewajiban warga negara. Ajukan pertanyaan kepada bot pembelajaran dan uji pemahaman melalui kuis otomatis.</p><button class="btn" onclick="showPage('materi')">Mulai belajar →</button> <button class="btn alt" onclick="showPage('chat')">Tanya DEMOKRASI AI</button></div><div class="heroart">🤖🏛️</div></div>
+ <h2 class="section-title">Apa yang dapat dilakukan?</h2>
+ <div class="cards">
+  <article class="card"><div class="ico">💬</div><h3>Asisten belajar</h3><p>Tanyakan istilah dan konsep demokrasi Pancasila melalui bot berbasis kumpulan jawaban pembelajaran.</p></article>
+  <article class="card"><div class="ico">📚</div><h3>Materi ringkas</h3><p>Pelajari lima pokok materi yang disusun bertahap dan disertai contoh kehidupan sekolah serta masyarakat.</p></article>
+  <article class="card"><div class="ico">📝</div><h3>Kuis interaktif</h3><p>Kerjakan soal pilihan ganda dan dapatkan skor otomatis serta pembahasan jawaban.</p></article>
+ </div>
+ <div class="notice"><b>Catatan:</b> Chatbot pada prototipe ini menggunakan pencocokan kata kunci (rule-based), bukan AI generatif yang memahami semua pertanyaan. Tidak memerlukan API key dan dapat berjalan secara offline setelah file dibuka.</div>
+ <h2 class="section-title">Tujuan pembelajaran</h2>
+ <div class="panel"><ul><li>Menjelaskan pengertian dan prinsip demokrasi Pancasila.</li><li>Mengidentifikasi nilai musyawarah dan pengambilan keputusan bersama.</li><li>Menganalisis penerapan hak, kewajiban, dan tanggung jawab warga negara.</li><li>Menunjukkan sikap menghargai perbedaan pendapat dalam kehidupan sehari-hari.</li></ul></div>
+</section>
+<section id="chat" class="page">
+ <div class="panel"><h2>💬 Tanya DEMOKRASI AI</h2><p class="muted">Pilih pertanyaan contoh atau ketik pertanyaan tentang demokrasi Pancasila, musyawarah, hak dan kewajiban, pemilu, atau Pancasila.</p>
+ <div class="chips"><button class="chip" onclick="askPreset('Apa itu demokrasi Pancasila?')">Apa itu demokrasi Pancasila?</button><button class="chip" onclick="askPreset('Apa tujuan musyawarah?')">Tujuan musyawarah</button><button class="chip" onclick="askPreset('Apa contoh hak dan kewajiban siswa?')">Hak dan kewajiban siswa</button><button class="chip" onclick="askPreset('Bagaimana menghargai perbedaan pendapat?')">Menghargai pendapat</button></div>
+ <div id="chatbox" class="chatbox"><div class="msg bot">Halo! Saya DEMOKRASI AI, asisten belajar PKN. Silakan bertanya tentang demokrasi Pancasila, musyawarah, hak dan kewajiban, pemilu, atau nilai Pancasila.</div></div>
+ <div class="chatrow"><input id="question" placeholder="Ketik pertanyaan Anda..." onkeydown="if(event.key==='Enter')sendQuestion()"><button class="btn" onclick="sendQuestion()">Kirim</button></div>
+ <p class="muted" style="font-size:12px">Jangan masukkan nama lengkap, NIP, alamat, kata sandi, atau data pribadi lainnya.</p></div>
+</section>
+<section id="materi" class="page">
+ <h2 class="section-title" style="margin-top:0">📚 Materi Demokrasi Pancasila</h2>
+ <p class="muted">Baca setiap bagian. Gunakan contoh untuk menghubungkan konsep dengan kehidupan sehari-hari.</p>
+ <details class="lesson" open><summary>1. Pengertian Demokrasi Pancasila</summary><div class="body"><p>Demokrasi Pancasila adalah sistem demokrasi yang berlandaskan nilai-nilai Pancasila. Pelaksanaannya mengutamakan kedaulatan rakyat, musyawarah, penghormatan terhadap martabat manusia, persatuan, dan keadilan.</p><p>Demokrasi bukan sekadar mengambil suara terbanyak. Proses pengambilan keputusan juga perlu menghormati hak, mendengarkan pendapat, dan mempertimbangkan kepentingan bersama.</p></div></details>
+ <details class="lesson"><summary>2. Prinsip dan Nilai Demokrasi Pancasila</summary><div class="body"><ul><li>Kedaulatan berada di tangan rakyat dan dilaksanakan menurut konstitusi.</li><li>Persamaan kedudukan warga negara di hadapan hukum.</li><li>Penghormatan terhadap hak asasi manusia dan kebebasan yang bertanggung jawab.</li><li>Keputusan mengutamakan musyawarah untuk mufakat.</li><li>Keadilan sosial dan kepentingan umum.</li></ul></div></details>
+ <details class="lesson"><summary>3. Musyawarah untuk Mufakat</summary><div class="body"><p>Musyawarah merupakan pembahasan bersama untuk mencapai keputusan yang dapat diterima dengan mempertimbangkan kepentingan bersama.</p><p><b>Contoh di sekolah:</b> kelas membahas tujuan kegiatan, setiap siswa diberi kesempatan menyampaikan pendapat, pendapat dicatat, lalu kelas mencari kesepakatan. Jika mufakat tidak tercapai, mekanisme pengambilan keputusan dilakukan secara adil sesuai aturan yang disepakati.</p></div></details>
+ <details class="lesson"><summary>4. Hak, Kewajiban, dan Tanggung Jawab Warga Negara</summary><div class="body"><p>Hak adalah sesuatu yang patut diterima, kewajiban adalah sesuatu yang harus dilaksanakan, sedangkan tanggung jawab adalah kesediaan menanggung akibat dari tindakan.</p><p>Di sekolah, siswa berhak memperoleh pembelajaran dan menyampaikan pendapat dengan santun. Siswa juga berkewajiban menaati tata tertib, menghormati guru dan teman, serta menjaga fasilitas bersama.</p></div></details>
+ <details class="lesson"><summary>5. Penerapan Demokrasi dalam Kehidupan Berbangsa</summary><div class="body"><p>Penerapan demokrasi dapat dilakukan dengan berpartisipasi secara bertanggung jawab, menghargai perbedaan, menaati hukum, menggunakan hak pilih sesuai ketentuan, mengawasi kebijakan publik secara santun, dan mengutamakan persatuan.</p><p>Di ruang digital, sikap demokratis diwujudkan dengan memeriksa informasi sebelum membagikan, tidak menyebarkan fitnah, menghormati pendapat, dan berdiskusi tanpa perundungan.</p></div></details>
+ <div class="notice">Materi ini merupakan bahan belajar ringkas. Guru perlu menyesuaikannya dengan capaian pembelajaran, tujuan pembelajaran, dan perangkat ajar yang digunakan di sekolah.</div>
+</section>
+<section id="quiz" class="page">
+ <div class="panel"><h2>📝 Kuis Demokrasi Pancasila</h2><p class="muted">Pilih satu jawaban paling tepat untuk setiap soal, lalu tekan Periksa Jawaban.</p>
+ <form id="quizform">
+ <div id="questions"></div>
+ <button type="button" class="btn" onclick="gradeQuiz()">Periksa jawaban</button> <button type="button" class="btn alt" onclick="resetQuiz()">Ulangi kuis</button>
+ </form><div id="result" class="result"></div></div>
+</section>
+<section id="about" class="page">
+ <div class="panel"><h2>Tentang DEMOKRASI AI</h2><p>DEMOKRASI AI adalah prototipe media pembelajaran digital untuk membantu murid SMA mempelajari Pendidikan Pancasila/PKN melalui materi, chatbot berbasis aturan, dan kuis interaktif.</p>
+ <div class="meta"><b>Pengembang</b><span>ANDI ZULKARNAIN, SH.S.Pd.</span><b>NIP</b><span>197910142022211010</span><b>Satuan pendidikan</b><span>SMA Negeri 11 Bone</span><b>Mata pelajaran</b><span>PKN / Pendidikan Pancasila</span><b>Sasaran</b><span>Kelas XI (kelas 2 SMA)</span><b>Jenis media</b><span>Website pembelajaran interaktif</span><b>Teknologi</b><span>HTML, CSS, JavaScript; chatbot rule-based; kuis otomatis</span></div></div>
+ <div class="notice"><b>Etika dan tanggung jawab:</b> Chatbot ini bukan pengganti guru dan bukan sumber hukum resmi. Periksa kembali informasi, gunakan sumber tepercaya, hormati hak cipta, dan jangan memasukkan data pribadi atau informasi rahasia.</div>
+</section>
+</main>
+<footer><div class="wrap"><strong>DEMOKRASI AI</strong> • Media Pembelajaran Interaktif PKN • SMA Negeri 11 Bone<br>Prototipe pembelajaran untuk Program 10.000 Karya Digital Guru 2026</div></footer>
+<script>
+const pages=['home','chat','materi','quiz','about'];
+function showPage(id){pages.forEach(p=>document.getElementById(p).classList.toggle('active',p===id));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const knowledge=[
+{keys:['demokrasi pancasila','apa itu demokrasi','pengertian demokrasi'],answer:'Demokrasi Pancasila adalah demokrasi yang berlandaskan nilai Pancasila. Pelaksanaannya mengutamakan kedaulatan rakyat, musyawarah, penghormatan martabat manusia, persatuan, dan keadilan.'},
+{keys:['musyawarah','mufakat'],answer:'Musyawarah adalah pembahasan bersama untuk mencari keputusan yang mempertimbangkan kepentingan bersama. Sikap pentingnya: mendengarkan, tidak memaksakan kehendak, menghargai pendapat, dan menerima hasil kesepakatan dengan tanggung jawab.'},
+{keys:['hak dan kewajiban','hak siswa','kewajiban siswa','hak warga','kewajiban warga'],answer:'Hak adalah sesuatu yang patut diterima, sedangkan kewajiban adalah sesuatu yang harus dilaksanakan. Contoh siswa: berhak memperoleh pembelajaran dan menyampaikan pendapat dengan santun; berkewajiban menaati tata tertib dan menghormati warga sekolah.'},
+{keys:['perbedaan pendapat','menghargai pendapat','toleransi'],answer:'Cara menghargai perbedaan pendapat: dengarkan sampai selesai, gunakan bahasa santun, sampaikan alasan berdasarkan fakta, hindari hinaan, dan cari titik temu demi kepentingan bersama.'},
+{keys:['pemilu','pemilihan umum','hak pilih'],answer:'Pemilu merupakan sarana pelaksanaan kedaulatan rakyat untuk memilih wakil atau pemimpin sesuai ketentuan peraturan perundang-undangan. Partisipasi yang baik dilakukan secara sadar, bebas, jujur, dan bertanggung jawab.'},
+{keys:['pancasila','sila keempat','sila 4'],answer:'Sila keempat Pancasila berbunyi “Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan”. Nilainya antara lain mengutamakan musyawarah, kebijaksanaan, dan tanggung jawab dalam mengambil keputusan.'},
+{keys:['contoh demokrasi','di sekolah','lingkungan sekolah'],answer:'Contoh demokrasi di sekolah: pemilihan ketua kelas secara terbuka dan adil, musyawarah menentukan kegiatan kelas, memberi kesempatan semua siswa berpendapat, serta menerima keputusan bersama.'},
+{keys:['konstitusi','uud','undang-undang dasar'],answer:'Konstitusi menjadi dasar penyelenggaraan negara dan membatasi kekuasaan agar berjalan sesuai aturan. Dalam konteks Indonesia, UUD Negara Republik Indonesia Tahun 1945 menjadi hukum dasar tertulis.'},
+{keys:['tanggung jawab'],answer:'Tanggung jawab adalah kesediaan melaksanakan kewajiban dan menerima konsekuensi dari tindakan. Dalam demokrasi, setiap orang perlu bertanggung jawab atas pendapat, pilihan, dan partisipasinya.'}
+];
+function botAnswer(q){let s=q.toLowerCase();for(const item of knowledge){if(item.keys.some(k=>s.includes(k)))return item.answer;}return 'Maaf, pertanyaan tersebut belum ada dalam kumpulan pengetahuan saya. Coba gunakan kata kunci: demokrasi Pancasila, musyawarah, hak dan kewajiban, pemilu, Pancasila, atau perbedaan pendapat. Anda juga dapat membaca menu Materi.';}
+function addMsg(text,who){let d=document.createElement('div');d.className='msg '+who;d.textContent=text;let box=document.getElementById('chatbox');box.appendChild(d);box.scrollTop=box.scrollHeight;}
+function sendQuestion(){let el=document.getElementById('question'),q=el.value.trim();if(!q)return;addMsg(q,'user');el.value='';setTimeout(()=>addMsg(botAnswer(q),'bot'),180);}
+function askPreset(q){document.getElementById('question').value=q;sendQuestion();}
+const qs=[
+['Apa tujuan utama demokrasi Pancasila?', ['Memberi kekuasaan tanpa batas kepada pemimpin','Mewujudkan kedaulatan rakyat berdasarkan nilai Pancasila','Menghapus perbedaan pendapat','Mengutamakan kepentingan kelompok tertentu'],1,'Demokrasi Pancasila menempatkan kedaulatan rakyat dalam kerangka nilai Pancasila dan konstitusi.'],
+['Sikap yang tepat saat musyawarah adalah...', ['Memaksakan pendapat sendiri','Memotong pembicaraan orang lain','Mendengarkan dan menghargai pendapat peserta','Meninggalkan forum ketika berbeda pendapat'],2,'Musyawarah menuntut sikap saling menghargai dan mencari keputusan bersama.'],
+['Sila Pancasila yang paling langsung memuat nilai permusyawaratan adalah...', ['Sila pertama','Sila kedua','Sila ketiga','Sila keempat'],3,'Sila keempat memuat permusyawaratan/perwakilan.'],
+['Contoh penerapan demokrasi di kelas adalah...', ['Ketua kelas memutuskan semuanya sendiri','Pemilihan ketua kelas secara adil dan terbuka','Melarang siswa menyampaikan saran','Mengabaikan kesepakatan kelas'],1,'Pemilihan yang adil memberi kesempatan berpartisipasi kepada warga kelas.'],
+['Yang dimaksud hak adalah...', ['Sesuatu yang patut diterima','Sesuatu yang selalu boleh dilanggar','Hukuman atas kesalahan','Tugas yang harus diselesaikan'],0,'Hak adalah sesuatu yang patut diterima atau diperoleh.'],
+['Contoh kewajiban siswa di sekolah yaitu...', ['Mendapatkan nilai','Menggunakan fasilitas tanpa aturan','Menaati tata tertib sekolah','Memilih semua kegiatan tanpa kesepakatan'],2,'Menaati tata tertib merupakan salah satu kewajiban siswa.'],
+['Jika mufakat belum tercapai, peserta musyawarah sebaiknya...', ['Bertengkar','Menghentikan komunikasi selamanya','Menggunakan mekanisme keputusan yang adil sesuai aturan','Memaksa peserta yang berbeda pendapat'],2,'Jika mufakat tidak tercapai, gunakan mekanisme yang disepakati secara adil.'],
+['Salah satu perilaku demokratis di media sosial adalah...', ['Menyebarkan kabar tanpa memeriksa','Menghina orang yang berbeda pendapat','Memeriksa informasi dan berdiskusi dengan santun','Membagikan data pribadi orang lain'],2,'Partisipasi digital perlu didasari verifikasi informasi dan sikap saling menghormati.'],
+['Mengapa warga negara perlu menaati konstitusi?', ['Agar kekuasaan tidak dibatasi','Agar penyelenggaraan negara berjalan sesuai hukum dasar','Agar hak warga dapat dihapus','Agar musyawarah tidak diperlukan'],1,'Konstitusi menjadi dasar penyelenggaraan negara dan pembatas kekuasaan.'],
+['Sikap yang mencerminkan persatuan dalam demokrasi adalah...', ['Mengutamakan kepentingan bersama tanpa menghapus perbedaan','Menolak semua kritik','Memaksakan keseragaman pendapat','Mendahulukan kelompok sendiri'],0,'Persatuan menghargai keberagaman dan mengutamakan kepentingan bersama.']
+];
+function renderQuiz(){let root=document.getElementById('questions');root.innerHTML='';qs.forEach((q,i)=>{let div=document.createElement('div');div.className='quizq';let p=document.createElement('p');p.textContent=(i+1)+'. '+q[0];div.appendChild(p);q[1].forEach((o,j)=>{let lab=document.createElement('label');lab.className='option';let inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=j;lab.appendChild(inp);lab.append(' '+String.fromCharCode(65+j)+'. '+o);div.appendChild(lab);});root.appendChild(div);});}
+function gradeQuiz(){let score=0,answered=0,details=[];qs.forEach((q,i)=>{let chosen=document.querySelector('input[name="q'+i+'"]:checked');if(chosen){answered++;if(Number(chosen.value)===q[2])score++;}details.push((i+1)+'. '+(chosen&&Number(chosen.value)===q[2]?'Benar':'Jawaban benar: '+String.fromCharCode(65+q[2]))+' — '+q[3]);});let res=document.getElementById('result');res.style.display='block';res.innerHTML='<h3>Hasil: '+score+' / '+qs.length+'</h3><p>Terjawab: '+answered+' dari '+qs.length+' soal. Nilai: '+Math.round(score/qs.length*100)+'</p><ol>'+details.map(x=>'<li>'+x.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</li>').join('')+'</ol>';res.scrollIntoView({behavior:'smooth',block:'nearest'});}
+function resetQuiz(){document.getElementById('quizform').reset();let r=document.getElementById('result');r.style.display='none';r.innerHTML='';}
+renderQuiz();
+</script>
+</body></html>
